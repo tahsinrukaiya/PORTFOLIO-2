@@ -1,6 +1,10 @@
 import auction_house from "../assets/auction-house.JPG";
 import eCommerce from "../assets/ecom.JPG";
 import holidayz from "../assets/holidaze.JPG";
+import rainyday from "../assets/rainyday.JPG";
+import museum from "../assets/museum.JPG";
+import blog from "../assets/blog.JPG";
+
 
 export default function Cards() {
     return (
@@ -81,6 +85,80 @@ export default function Cards() {
                                     </a></h6>
                                 <h6>Live Site
                                     <a href="https://holidayzruk.netlify.app" target="_blank"
+                                        rel="noopener noreferrer"><i className="fa-solid fa-link  px-5 mt-2"></i></a></h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="col-12 col-md-6 col-lg-4">
+                    <div className="card mt-5">
+                        <img src={rainyday} className="card-img-top pt-3 px-3" alt="..."></img>
+                        <h5 className="card-title px-3 mt-3">Rainy Day</h5>
+                        <p className="project-detail px-3">An online shop selling rain jackets of men and women. In this project
+                            I have used HTML, CSS, JS and WP API. The data on the site is displayed
+                            dynamically using WordPress API.</p>
+                        <div className="overlay">
+                            <h5 className="card-title px-3">Rainy Day</h5>
+                            <div className="links mt-3 d-flex">
+                                <h6>Github Link
+                                    <a
+                                        href="https://github.com/tahsinrukaiya/Rainy-Day-WPAPI.git"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        <i className="fa-brands fa-github px-5 mt-2"></i>
+                                    </a></h6>
+                                <h6>Live Site
+                                    <a href="https://lambent-griffin-37df7f.netlify.app" target="_blank"
+                                        rel="noopener noreferrer"><i className="fa-solid fa-link  px-5 mt-2"></i></a></h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="col-12 col-md-6 col-lg-4">
+                    <div className="card mt-5">
+                        <img src={museum} className="card-img-top pt-3 px-3" alt="..."></img>
+                        <h5 className="card-title px-3 mt-3">Science Museum</h5>
+                        <p className="project-detail px-3">An online science museum for school going children.
+                            This is a static web page.In this project I have used only basic HTML and CSS.</p>
+                        <div className="overlay">
+                            <h5 className="card-title px-3">Science Museum</h5>
+                            <div className="links mt-3 d-flex">
+                                <h6>Github Link
+                                    <a
+                                        href="https://github.com/tahsinrukaiya/SEMESTER-PROJECT-1.git"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        <i className="fa-brands fa-github px-5 mt-2"></i>
+                                    </a></h6>
+                                <h6>Live Site
+                                    <a href="https://clinquant-unicorn-e464de.netlify.app" target="_blank"
+                                        rel="noopener noreferrer"><i className="fa-solid fa-link  px-5 mt-2"></i></a></h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="col-12 col-md-6 col-lg-4">
+                    <div className="card mt-5">
+                        <img src={blog} className="card-img-top pt-3 px-3" alt="..."></img>
+                        <h5 className="card-title px-3 mt-3">Travel Blog</h5>
+                        <p className="project-detail px-3">An online travel blog for travel enthusiasts.In this project
+                            I have used HTML, CSS, Vanilla JS and WP API. All the data
+                            on the site displayed dynamically using WordPress API.</p>
+                        <div className="overlay">
+                            <h5 className="card-title px-3">Travel Blog</h5>
+                            <div className="links mt-3 d-flex">
+                                <h6>Github Link
+                                    <a
+                                        href="https://github.com/Noroff-FEU-Assignments/project-exam-1-tahsinrukaiya.git"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        <i className="fa-brands fa-github px-5 mt-2"></i>
+                                    </a></h6>
+                                <h6>Live Site
+                                    <a href="https://serene-kulfi-d123e4.netlify.app" target="_blank"
                                         rel="noopener noreferrer"><i className="fa-solid fa-link  px-5 mt-2"></i></a></h6>
                             </div>
                         </div>

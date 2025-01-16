@@ -15,8 +15,8 @@ export default function Skills() {
                         <li className="skill-item me-3 border pt-3 pb-3 px-3 rounded">HTML <img src={html} className="skill-icon mx-2"></img></li>
                         <li className="skill-item me-3 border pt-3 pb-3 px-3 rounded">CSS<img src={css} className="skill-icon mx-2"></img></li>
                         <li className="skill-item me-3 border pt-3 pb-3 px-3 rounded">JS<img src={js} className="skill-icon mx-2"></img></li>
-                        <li className="skill-item me-3 border pt-3 pb-3 px-3 rounded">React<img src={bootstrap} className="skill-icon mx-2"></img></li>
-                        <li className="skill-item me-3 border pt-3 pb-3 px-3 rounded">Bootstrap <img src={react} className="skill-icon mx-2"></img></li>
+                        <li className="skill-item me-3 border pt-3 pb-3 px-3 rounded">React<img src={react} className="skill-icon mx-2"></img></li>
+                        <li className="skill-item me-3 border pt-3 pb-3 px-3 rounded">Bootstrap <img src={bootstrap} className="skill-icon mx-2"></img></li>
                         <li className="skill-item me-3 border pt-3 pb-3 px-3 rounded">Figma<img src={figma} className="skill-icon mx-2"></img></li>
                     </ul>
                 </div>
