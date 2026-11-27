@@ -4,6 +4,7 @@ import holidayz from "../assets/holidaze.JPG";
 import rainyday from "../assets/rainyday.JPG";
 import museum from "../assets/museum.JPG";
 import blog from "../assets/blog.JPG";
+import gravid_info from "../assets/gravid_info.JPG";
 
 
 export default function Cards() {
@@ -13,17 +14,17 @@ export default function Cards() {
                 <h2 className="text-center mb-5 mt-5">My Projects</h2>
                 <div className="col-12 col-md-6 col-lg-4">
                     <div className="card">
-                        <img src={auction_house} className="card-img-top pt-3 px-3" alt="..."></img>
+                        <img src={gravid_info} className="card-img-top pt-3 px-3" style={{ height: "300px", objectFit: "contain" }} alt="Skjermbilder fra GravidInfo-prototypen"></img>
                         <h5 className="card-title px-3 mt-3">GravidInfo</h5>
                         <p className="project-detail px-3">
-
+                            A mobile app prototype that helps people in Norway find reliable
+                            information during pregnancy.
                         </p>
                         <div className="overlay">
                             <h5 className="card-title px-3">GravidInfo</h5>
-                            <div className="links mt-3 d-flex">
-                                <h6>Case Study
-                                </h6>
-
+                            <div className="px-3 pb-3">
+                                <a className="link-dark" href="/gravidinfo.html">View case study
+                                    <i className="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a>
                             </div>
                         </div>
                     </div>
@@ -82,7 +83,7 @@ export default function Cards() {
                     </div>
                 </div>
                 <div className="col-12 col-md-6 col-lg-4">
-                    <div className="card">
+                    <div className="card mt-5">
                         <img src={holidayz} className="card-img-top pt-3 px-3" alt="..."></img>
                         <h5 className="card-title px-3 mt-3">Holidayz Booking</h5>
                         <p className="project-detail px-3">An application designed for seamless accommodation booking experiences.

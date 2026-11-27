@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="nb">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="GravidInfo er et UX-designprosjekt om å gjøre pålitelig
+      graviditetsinformasjon enklere å finne.">
+    <title>GravidInfo | UX-portefølje</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+    <a class="visually-hidden-focusable position-absolute top-0 start-0 bg-white p-3" href="#hovedinnhold">
+        Hopp til innhold
+    </a>
+
+    <header class="bg-white border-bottom">
+        <nav class="container py-3" aria-label="Portefølje">
+            <a class="link-dark" href="/">← Tilbake til porteføljen</a>
+        </nav>
+    </header>
+
+    <main id="hovedinnhold" class="container py-5">
+        <section class="row align-items-center g-4 mb-5" aria-labelledby="tittel">
+            <div class="col-12 col-lg-6">
+                <p class="text-secondary mb-2">UX-design · Eksamensprosjekt</p>
+                <h1 id="tittel" class="display-4 fw-semibold">GravidInfo</h1>
+                <p class="lead">
+                    En mobilprototype som skal gjøre det enklere for gravide i Norge
+                    å finne pålitelig informasjon om graviditeten.
+                </p>
+                <p>
+                    <strong>Mitt arbeid:</strong> Prototyping i Figma,
+                    tilgjengelighetsgjennomgang og brukertesting.
+                </p>
+                <a class="btn btn-dark"
+                    href="https://www.figma.com/design/4EJDP0FUFVmM6q0ay8KfzZ/Arbeidskrav-1-GA?node-id=0-1&p=f&t=5GBTAMhgkBabfQMV-0L">
+                    Åpne Figma-prototypen
+                </a>
+            </div>
+
+            <div class="col-12 col-lg-6">
+                <figure class="mb-0">
+                    <img class="img-fluid rounded border" src="../src/assets/gravid_info.JPG"
+                        alt="Forsiden i GravidInfo og artikkelen om jern i graviditeten">
+                    <figcaption class="small text-secondary mt-2">
+                        Forsiden og temasiden i Figma-prototypen.
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <div class="row">
+            <div class="col-12 col-lg-9 col-xl-8">
+                <section class="mb-5" aria-labelledby="bakgrunn">
+                    <h2 id="bakgrunn">Bakgrunn og målgruppe</h2>
+                    <p>
+                        Når man har et spørsmål om graviditeten, kan det ta tid å finne
+                        et tydelig svar og sjekke hvor informasjonen kommer fra.
+                        Målet med GravidInfo var å samle vanlige temaer som kosthold,
+                        vitaminer og graviditetsplager på ett sted, med synlige
+                        henvisninger til kildene.
+                    </p>
+                </section>
+
+                <section class="mb-5" aria-labelledby="prosess">
+                    <h2 id="prosess">Fra AK2 til AK3</h2>
+                    <p>
+                        Jeg tok utgangspunkt i prototypen fra AK2 og gjennomgikk
+                        utvalgte skjermer i Figma. Deretter oppdaterte jeg prototypen
+                        og brukertestet den nye versjonen. Tilbakemeldingen fra testen
+                        ga meg grunnlag for å prioritere videre forbedringer.
+                    </p>
+                </section>
+
+                <section class="mb-5" aria-labelledby="tilgjengelighet">
+                    <h2 id="tilgjengelighet">Tilgjengelighetsgjennomgang</h2>
+                    <p>
+                        Jeg brukte Stark i Figma til å kontrollere kontrast, typografi
+                        og størrelsen på trykkflater. Jeg vurderte også hvordan synlig
+                        tastaturfokus kunne vises i prototypen.
+                    </p>
+
+                    <div class="bg-white border rounded p-4">
+                        <h3 class="h5">1. Tekst i den gule infoboksen</h3>
+                        <p>
+                            Da teksten hadde 77 prosent opasitet, målte Stark kontrasten
+                            til 4,25:1. Det var under WCAG AA-grensen på 4,5:1 for vanlig
+                            tekst. Jeg økte opasiteten til 100 prosent og målte kontrasten
+                            på nytt.
+                        </p>
+
+                        <h3 class="h5">2. Kontrast mellom hvitt og korall</h3>
+                        <p>
+                            Hvit tekst (#FFFFFF) mot korallbakgrunnen (#E07A5F) ga et
+                            kontrastforhold på 2,95:1. Jeg byttet til mørk tekst (#2C2C2C),
+                            som ga en kontrast på 4,73:1 og oppfylte AA-kravet for vanlig tekst.
+                        </p>
+
+                        <h3 class="h5">3. Tastaturfokus i søkefeltet</h3>
+                        <p class="mb-0">
+                            Søkefeltet manglet en synlig fokusmarkering. I Figma viste jeg
+                            hvordan feltet kan se ut når det får tastaturfokus. Selve
+                            tastaturnavigasjonen må testes når appen er utviklet.
+                        </p>
+                    </div>
+                </section>
+
+                <section class="mb-5" aria-labelledby="brukertest">
+                    <h2 id="brukertest">Brukertest og videre forbedringer</h2>
+                    <p>
+                        Jeg ba én deltaker finne informasjon om jern, finne kilden
+                        og finne råd om et vanlig graviditetssymptom. Hun fant
+                        informasjonen om jern og kilden raskt. Hun fortalte at den
+                        synlige kildehenvisningen gjorde at hun stolte mer på innholdet.
+                    </p>
+                    <p>
+                        Hun ønsket også mer utfyllende informasjon og tekst som var
+                        lettere å skanne. Tilbakemeldingen ga meg et konkret grep
+                        for jernsiden: å dele de lengre avsnittene opp i punktlister.
+                        Hun foreslo også engelsk språkvalg og en bredere symptomoversikt.
+                    </p>
+                </section>
+
+                <section class="mb-5" aria-labelledby="refleksjon">
+                    <h2 id="refleksjon">Refleksjon</h2>
+                    <p>
+                        Kontrasttesten lærte meg at jeg må måle teksten slik den
+                        faktisk vises. Både bakgrunnsfargen og opasiteten påvirket
+                        hvor lett den var å lese. Brukertesten viste også hvordan
+                        en synlig kildehenvisning kan gjøre informasjonen mer
+                        troverdig for leseren.
+                    </p>
+                    <p>
+                        Jeg innhentet samtykke til brukertesten og anonymiserte
+                        svarene. For forsiden vurderte jeg en løsning der brukeren
+                        kan velge svangerskapsuke uten at valget lagres.
+                    </p>
+                    <p>
+                        I den tidlige fasen brukte jeg KI til å simulere
+                        respondentsvar. I eksamensrapporten beskriver jeg hvordan
+                        dette materialet ble brukt, og hvilke funn som kom fra
+                        den faktiske brukertesten.
+                    </p>
+                </section>
+
+                <a class="btn btn-outline-dark" href="/">
+                    ← Tilbake til porteføljen
+                </a>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
