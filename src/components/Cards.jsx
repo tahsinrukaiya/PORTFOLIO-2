@@ -14,6 +14,23 @@ export default function Cards() {
                 <div className="col-12 col-md-6 col-lg-4">
                     <div className="card">
                         <img src={auction_house} className="card-img-top pt-3 px-3" alt="..."></img>
+                        <h5 className="card-title px-3 mt-3">GravidInfo</h5>
+                        <p className="project-detail px-3">
+
+                        </p>
+                        <div className="overlay">
+                            <h5 className="card-title px-3">GravidInfo</h5>
+                            <div className="links mt-3 d-flex">
+                                <h6>Case Study
+                                </h6>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="col-12 col-md-6 col-lg-4">
+                    <div className="card">
+                        <img src={auction_house} className="card-img-top pt-3 px-3" alt="..."></img>
                         <h5 className="card-title px-3 mt-3">Auction House</h5>
                         <p className="project-detail px-3">
                             A dynamic online platform where users can engage in buying and selling activities through an intuitive auction system.
