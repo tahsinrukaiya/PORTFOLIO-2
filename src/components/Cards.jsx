@@ -4,7 +4,7 @@ import holidayz from "../assets/holidaze.JPG";
 import rainyday from "../assets/rainyday.JPG";
 import museum from "../assets/museum.JPG";
 import blog from "../assets/blog.JPG";
-import gravid_info from "../assets/gravid_info.JPG";
+const gravidInfo = "/images/gravid_info.JPG";
 
 
 export default function Cards() {
@@ -14,7 +14,7 @@ export default function Cards() {
                 <h2 className="text-center mb-5 mt-5">My Projects</h2>
                 <div className="col-12 col-md-6 col-lg-4">
                     <div className="card">
-                        <img src={gravid_info} className="card-img-top pt-3 px-3" style={{ height: "300px", objectFit: "contain" }} alt="Skjermbilder fra GravidInfo-prototypen"></img>
+                        <img src={gravidInfo} className="card-img-top pt-3 px-3" style={{ height: "300px", objectFit: "contain" }} alt="Skjermbilder fra GravidInfo-prototypen"></img>
                         <h5 className="card-title px-3 mt-3">GravidInfo</h5>
                         <p className="project-detail px-3">
                             A mobile app prototype that helps people in Norway find reliable
